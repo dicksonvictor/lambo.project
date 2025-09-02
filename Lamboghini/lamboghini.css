@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:black;
+    padding: 14px 20px;
+    position: static;
+}
+
+.nav-p {
+    text-align: center;
+    box-shadow: blueviolet;
+    justify-items: right;
+}
+
+.logo img {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: linear-gradient(45deg, #ff6a00, #ee0979);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.nav links {
+  display: flex;
+  list-style-type: none;
+  justify-content: center;
+  margin-top: 5px;
+  padding-top: 5px;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: gray;
+}
+
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    height: 100vh;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.history {
+    border: 2px solid;
+    background-color: brown;
+
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  gap: 10px;
+  padding: 10px;
+}
+
+.grid-container > div {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 10px;
+  font-size: 30px;
+  border-radius: 10%;
+  box-shadow: #f1f1f1;
+}
+
+.grid-container p {
+  color: #333333;
+  text-shadow: 2px 2px 4px #000;
+}
+
+.item1 {
+  grid-row: 1 / span 2;
+}
+
+.item1 img{
+  width: 500px;
+  height: 600px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.btn {
+   background: white;
+   color: black;
+   text-align: center;
+   padding: 10px;
+   border-radius: 8px;
+   text-decoration: none;
+   font-weight: bold;
+   border: 2px solid transparent;
+}
+.btn:hover {
+   background-color: cyan;
+   color: white;
+   border: 2px solid rgb(109, 67, 67);
+}
+
+.social-icons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .social-icons a {
+            font-size: 24px;
+        }
+        
+        .social-icons a:hover {
+            transform: translateY(-3px);
+            background-color: #1da1f2;
+        }
+        
+
+.social-icons a {
+   text-decoration: none;
+   color: white;
+   font-size: 20px;
+   width: 40px;
+   height: 40px;
+   background-color: #333;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+   transition: backround 0.3s;
+   
+}
+
+ 
+.icon:hover{
+   transform: scale(1.1);
+   color: aquamarine;
+}
+
+.icon.facebook:hover {
+   background-color: #3b5998;
+}
+
+.icon.instagram:hover{
+   background: radial-gradient(circle at (52, 14));
+}
+
+.icon.twitter:hover{
+   background-color: #1da1f2;
+}
+
+.icon.linkedin:hover{
+   background-color: #0077b5;
+}
+
+.history-button {
+  background: white;
+  color: rgb(154, 154, 154);
+  padding: 3px 0;
+  margin-right: 50px;
+  margin-left: 50px;
+  margin-bottom: 40px;
+  border-radius: 20px;
+  margin-top: -10px;
+}
+
+.history-button img{
+  width: 25px;
+  margin-top: 16rem;
+  cursor: pointer;
+}
+
+.history-button button{
+background: white;
+color: rgba(212, 31, 31);
+border: none;
+outline: none;
+box-shadow: 0 5px 10px rgba(244, 67, 54, 0.5);
+padding: 15px 60px;
+cursor: pointer;
+border-radius: 69px;
+margin-bottom: 70px;
+font-weight: 600;
+font-size: 16px;
+margin-top: -50px;
+justify-content: center;
+}
+
+footer {
+    text-align: center;
+    color: #f1f1f1;
+            padding: 30px 0;
+            background-color: #1a1a1a;
+            margin-top: 50px;
+        }
+
+
+        /* phone (<600px) */
+        @media (max-width: 600px) {
+            .footer-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                gap: 20px;
+            }
+        }
+
+
+
+
